@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Personalizados -->
+    <link rel="stylesheet" href="../CSS/variables.css">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+    <link rel="stylesheet" href="../CSS/noticias.css">
+
+    <title>Noticias - Taller de Mecánica</title>
+</head>
+
+<body>
+
+    <!-- HEADER/NAVEGACIÓN -->
+    <header class="header-principal">
+        <nav class="navbar navbar-expand-lg navbar-dark w-100" style="padding: 0; background: none;">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="mecanica.html">
+                    <img src="../imagenes/logo-blanco.png" alt="Logo Taller">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="mecanica.html">INICIO</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html">NOSOTROS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="servicios.html">SERVICIOS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="noticias.html">NOTICIAS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">CONTACTO</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN HERO -->
+    <section class="seccion-noticias-hero">
+        <h1 class="titulo-hero">Blog de Noticias</h1>
+        <p>Mantente informado sobre los últimos avances en mecánica automotriz</p>
+    </section>
+
+    <!-- FILTROS Y BÚSQUEDA -->
+    <section class="seccion">
+        <div class="container">
+            <div class="filtros-container">
+                <div class="filtro-grupo">
+                    <h5>Filtrar por categoría:</h5>
+                    <div class="botones-filtro">
+                        <button class="btn-filtro activo" onclick="filtrarNoticias('todas')">Todas</button>
+                        <button class="btn-filtro" onclick="filtrarNoticias('consejos')">Consejos</button>
+                        <button class="btn-filtro" onclick="filtrarNoticias('tecnologia')">Tecnología</button>
+                        <button class="btn-filtro" onclick="filtrarNoticias('normativa')">Normativa</button>
+                    </div>
+                </div>
+
+                <div class="buscador-container">
+                    <input type="text" id="buscadorNoticias" class="form-control" placeholder="🔍 Buscar noticias...">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="seccion">
+        <div class="container">
+            <div class="noticias-grid">
+
+                <!-- NOTICIA 1 -->
+                <article class="noticia animar-entrada">
+                    <div class="noticia-card">
+                        <div class="cabeceranoticia">
+                            <span class="etiqueta">Consejos</span>
+                            <h2 class="titulonoticia">El impacto del tráfico de Medellín en tu sistema de frenos</h2>
+                            <p class="fecha-noticia">📅 Hace 2 días</p>
+                        </div>
+                        <div class="contenidonoticia">
+                            <p class="parrafonoticia">
+                                ¿Sabías que un conductor en Medellín usa sus frenos un 40% más que uno en una ciudad
+                                plana? El constante "arranca y frena" en los trancones de la Autopista Sur aceleran el
+                                desgaste de las pastillas.
+                            </p>
+                            <div class="destacado">
+                                <span class="icono">🔧</span>
+                                <p><strong>El consejo del experto:</strong> Recomendamos revisar el líquido de frenos
+                                    cada 10,000 km para mantener la máxima potencia de frenado.</p>
+                            </div>
+                            <button class="btn btn-custom-outline w-100 mt-3" onclick="leerMasNoticia(this)">Leer
+                                más</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- NOTICIA 2 -->
+                <article class="noticia animar-entrada">
+                    <div class="noticia-card">
+                        <div class="cabeceranoticia">
+                            <span class="etiqueta">Tecnología</span>
+                            <h2 class="titulonoticia">Transición hacia lo Híbrido: ¿Qué mantenimiento necesitan?</h2>
+                            <p class="fecha-noticia">📅 Hace 5 días</p>
+                        </div>
+                        <div class="contenidonoticia">
+                            <p class="parrafonoticia">
+                                Los vehículos híbridos requieren cuidados específicos. El motor de combustión sigue ahí
+                                y necesita mantenimiento especializado. Nuestro taller cuenta con equipos de diagnóstico
+                                para sistemas dual.
+                            </p>
+                            <div class="destacado">
+                                <span class="icono">⚡</span>
+                                <p><strong>Lo nuevo:</strong> Implementamos protocolos de revisión para baterías de alta
+                                    tensión asegurando máximo ahorro de combustible.</p>
+                            </div>
+                            <button class="btn btn-custom-outline w-100 mt-3" onclick="leerMasNoticia(this)">Leer
+                                más</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- NOTICIA 3 -->
+                <article class="noticia animar-entrada">
+                    <div class="noticia-card">
+                        <div class="cabeceranoticia">
+                            <span class="etiqueta">Normativa</span>
+                            <h2 class="titulonoticia">Evita multas: Cambios en la revisión técnico-mecánica 2026</h2>
+                            <p class="fecha-noticia">📅 Hace 1 semana</p>
+                        </div>
+                        <div class="contenidonoticia">
+                            <p class="parrafonoticia">
+                                Las autoridades han intensificado controles de emisiones en el Valle de Aburrá. Una
+                                revisión preventiva a tiempo evita multas y contribuye al medio ambiente. Contamos con
+                                sistema de "Pre-Revisión".
+                            </p>
+                            <div class="destacado">
+                                <span class="icono">📋</span>
+                                <p><strong>Ventaja:</strong> Garantizamos que tu vehículo pase sin inconvenientes en el
+                                    primer intento con nuestro servicio especializado.</p>
+                            </div>
+                            <button class="btn btn-custom-outline w-100 mt-3" onclick="leerMasNoticia(this)">Leer
+                                más</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- NOTICIA 4 -->
+                <article class="noticia animar-entrada">
+                    <div class="noticia-card">
+                        <div class="cabeceranoticia">
+                            <span class="etiqueta">Consejos</span>
+                            <h2 class="titulonoticia">Cómo mantener el aire acondicionado de tu vehículo en óptimas
+                                condiciones</h2>
+                            <p class="fecha-noticia">📅 Hace 1 semana</p>
+                        </div>
+                        <div class="contenidonoticia">
+                            <p class="parrafonoticia">
+                                El aire acondicionado es un sistema complejo que requiere mantenimiento periódico. La
+                                mayoría de propietarios lo descuidan hasta que deja de funcionar, causando reparaciones
+                                costosas.
+                            </p>
+                            <div class="destacado">
+                                <span class="icono">❄️</span>
+                                <p><strong>Recomendación:</strong> Realiza mantenimiento preventivo cada 2 años para
+                                    evitar daños mayores y disfrutar de aire frío todo el año.</p>
+                            </div>
+                            <button class="btn btn-custom-outline w-100 mt-3" onclick="leerMasNoticia(this)">Leer
+                                más</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- NOTICIA 5 -->
+                <article class="noticia animar-entrada">
+                    <div class="noticia-card">
+                        <div class="cabeceranoticia">
+                            <span class="etiqueta">Tecnología</span>
+                            <h2 class="titulonoticia">Sistema de inyección directa: Lo que debes saber</h2>
+                            <p class="fecha-noticia">📅 Hace 10 días</p>
+                        </div>
+                        <div class="contenidonoticia">
+                            <p class="parrafonoticia">
+                                La inyección directa es una tecnología revolucionaria que mejora la eficiencia del
+                                combustible. Sin embargo, requiere combustibles de calidad y servicio especializado para
+                                mantener su rendimiento óptimo.
+                            </p>
+                            <div class="destacado">
+                                <span class="icono">💨</span>
+                                <p><strong>Dato importante:</strong> Nuestros técnicos están certificados en diagnóstico
+                                    y reparación de sistemas de inyección directa de todas las marcas.</p>
+                            </div>
+                            <button class="btn btn-custom-outline w-100 mt-3" onclick="leerMasNoticia(this)">Leer
+                                más</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- NOTICIA 6 -->
+                <article class="noticia animar-entrada">
+                    <div class="noticia-card">
+                        <div class="cabeceranoticia">
+                            <span class="etiqueta">Normativa</span>
+                            <h2 class="titulonoticia">Nuevas regulaciones de contaminación: Qué significa para tu auto
+                            </h2>
+                            <p class="fecha-noticia">📅 Hace 2 semanas</p>
+                        </div>
+                        <div class="contenidonoticia">
+                            <p class="parrafonoticia">
+                                Colombiaestá implementando nuevos estándares de emisión alineados con normativas
+                                internacionales. Esto afectará directamente a vehículos antiguos y aquellos con
+                                problemas de emisión.
+                            </p>
+                            <div class="destacado">
+                                <span class="icono">🌍</span>
+                                <p><strong>Acción recomendada:</strong> Programa una revisión ambiental ahora para
+                                    verificar si tu auto cumple con los nuevos requisitos.</p>
+                            </div>
+                            <button class="btn btn-custom-outline w-100 mt-3" onclick="leerMasNoticia(this)">Leer
+                                más</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- CALL-TO-ACTION -->
+    <section class="seccion seccion-gris">
+        <div class="container text-center">
+            <h2 class="titulo-principal">¿Necesitas ayuda técnica?</h2>
+            <p style="font-size: 16px; color: #666; margin-bottom: 25px;">
+                Contacta con nuestro equipo de expertos para cualquier duda sobre mantenimiento o reparaciones.
+            </p>
+            <a href="contacto.html" class="btn btn-custom btn-lg">Agendar asesoría</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-principal">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <img src="../imagenes/logo.png" alt="Logo" style="height: 60px; margin-bottom: 15px;">
+                    <p>Manténte al día con consejos, tecnología y normativa en mecánica automotriz.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Navegación</h5>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="mecanica.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+                        <li><a href="servicios.html" class="text-white-50 text-decoration-none">Servicios</a></li>
+                        <li><a href="noticias.html" class="text-white-50 text-decoration-none">Noticias</a></li>
+                        <li><a href="contacto.html" class="text-white-50 text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Conecta</h5>
+                    <p class="text-white-50" style="font-size: 14px;">
+                        📞 +57 (4) XXX XXXX<br>
+                        📧 info@tallermecánica.com<br>
+                        📍 Medellín, Valle de Aburrá
+                    </p>
+                </div>
+            </div>
+            <hr style="border-color: rgba(255,255,255,0.2);">
+            <div class="text-center">
+                <p style="font-size: 12px; color: #999;">
+                    © 2026 Taller de Mecánica. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="../JS/main.js"></script>
+
+    <!-- Script adicional para noticias -->
+    <script>
+        function leerMasNoticia(btn) {
+            btn.textContent = btn.textContent === 'Leer más' ? 'Leer menos' : 'Leer más';
+        }
+
+        // Buscador de noticias
+        document.getElementById('buscadorNoticias').addEventListener('keyup', function (e) {
+            const busqueda = e.target.value.toLowerCase();
+            const noticias = document.querySelectorAll('.noticia');
+
+            noticias.forEach(noticia => {
+                const titulo = noticia.querySelector('.titulonoticia').textContent.toLowerCase();
+                const contenido = noticia.querySelector('.parrafonoticia').textContent.toLowerCase();
+
+                if (titulo.includes(busqueda) || contenido.includes(busqueda)) {
+                    noticia.style.display = 'block';
+                } else {
+                    noticia.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

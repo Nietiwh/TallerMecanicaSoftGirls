@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Personalizados -->
+    <link rel="stylesheet" href="../CSS/variables.css">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+    <link rel="stylesheet" href="../CSS/contacto.css">
+
+    <title>Contacto - Taller de Mecánica</title>
+</head>
+
+<body>
+
+    <!-- HEADER/NAVEGACIÓN -->
+    <header class="header-principal">
+        <nav class="navbar navbar-expand-lg navbar-dark w-100" style="padding: 0; background: none;">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="mecanica.html">
+                    <img src="../imagenes/logo-blanco.png" alt="Logo Taller">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="mecanica.html">INICIO</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html">NOSOTROS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="servicios.html">SERVICIOS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="noticias.html">NOTICIAS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contacto.html">CONTACTO</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN HERO -->
+    <section class="seccion-contacto-hero">
+        <h1 class="titulo-hero">Contacto</h1>
+        <p>Nos encantaría escucharte. ¿Tienes alguna pregunta o necesitas agendar tu cita?</p>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="seccion">
+        <div class="container">
+            <div class="row">
+                <!-- FORMULARIO -->
+                <div class="col-lg-8 mb-5">
+                    <div class="formulario-container">
+                        <h2 class="titulo-formulario">Agenda tu cita</h2>
+                        <p class="texto-formulario">Completa el formulario y nos comunicaremos contigo para confirmar tu
+                            visita en las próximas 24 horas.</p>
+
+                        <form class="formulario-contacto">
+                            <!-- DATOS PERSONALES -->
+                            <div class="seccion-form mb-4">
+                                <h3 class="titulo-seccion">Datos personales</h3>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Nombre completo</label>
+                                        <input type="text" class="form-control" placeholder="Tu nombre completo"
+                                            required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Teléfono</label>
+                                        <input type="tel" class="form-control" placeholder="+57 3XX XXX XXXX" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Correo electrónico</label>
+                                        <input type="email" class="form-control" placeholder="correo@ejemplo.com"
+                                            required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">¿Cómo nos conociste?</label>
+                                        <select class="form-select" required>
+                                            <option value="">Selecciona una opción</option>
+                                            <option>Recomendación de amigos</option>
+                                            <option>Redes sociales</option>
+                                            <option>Google / Buscador</option>
+                                            <option>Pasé por el taller</option>
+                                            <option>Publicidad</option>
+                                            <option>Otro</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- DATOS DEL VEHÍCULO -->
+                            <div class="seccion-form mb-4">
+                                <h3 class="titulo-seccion">Información del vehículo</h3>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Marca</label>
+                                        <select class="form-select" required>
+                                            <option value="">Selecciona marca</option>
+                                            <option>Chevrolet</option>
+                                            <option>Renault</option>
+                                            <option>Mazda</option>
+                                            <option>Toyota</option>
+                                            <option>Kia</option>
+                                            <option>Hyundai</option>
+                                            <option>Ford</option>
+                                            <option>Nissan</option>
+                                            <option>Honda</option>
+                                            <option>Volkswagen</option>
+                                            <option>Otra</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Modelo</label>
+                                        <input type="text" class="form-control" placeholder="Ej: Spark, Sandero..."
+                                            required>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Año</label>
+                                        <input type="number" class="form-control" placeholder="2019" min="1990"
+                                            max="2026" required>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Placa</label>
+                                        <input type="text" class="form-control" placeholder="ABC 123" maxlength="7"
+                                            style="text-transform:uppercase" required>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Tipo de vehículo</label>
+                                        <select class="form-select" required>
+                                            <option value="">Selecciona</option>
+                                            <option>Automóvil</option>
+                                            <option>Camioneta / SUV</option>
+                                            <option>Híbrido / Eléctrico</option>
+                                            <option>Motocicleta</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Kilometraje aproximado</label>
+                                        <input type="number" class="form-control" placeholder="45000">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- SERVICIO REQUERIDO -->
+                            <div class="seccion-form mb-4">
+                                <h3 class="titulo-seccion">Servicio que necesitas</h3>
+                                <div class="row g-2">
+                                    <div class="col-md-6">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="s1">
+                                            <label class="form-check-label" for="s1">Mantenimiento preventivo</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="s2">
+                                            <label class="form-check-label" for="s2">Revisión de frenos</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="s3">
+                                            <label class="form-check-label" for="s3">Diagnóstico electrónico</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="s4">
+                                            <label class="form-check-label" for="s4">Alistamiento técnico</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="s5">
+                                            <label class="form-check-label" for="s5">Alineación y balanceo</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="s6">
+                                            <label class="form-check-label" for="s6">Sistema de suspensión</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- MENSAJE ADICIONAL -->
+                            <div class="seccion-form mb-4">
+                                <h3 class="titulo-seccion">Información adicional</h3>
+                                <div>
+                                    <label class="form-label">Describe tu situación o problema (opcional)</label>
+                                    <textarea class="form-control" rows="4"
+                                        placeholder="Cuéntanos qué problema tienes con tu vehículo..."></textarea>
+                                </div>
+                            </div>
+
+                            <!-- FECHA Y HORA DE CITA -->
+                            <div class="seccion-form mb-4">
+                                <h3 class="titulo-seccion">Fecha y hora preferida</h3>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Fecha preferida</label>
+                                        <input type="date" class="form-control" id="fecha" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Hora preferida</label>
+                                        <select class="form-select" required>
+                                            <option value="">Selecciona una hora</option>
+                                            <option>7:00 AM</option>
+                                            <option>8:00 AM</option>
+                                            <option>9:00 AM</option>
+                                            <option>10:00 AM</option>
+                                            <option>11:00 AM</option>
+                                            <option>12:00 PM</option>
+                                            <option>1:00 PM</option>
+                                            <option>2:00 PM</option>
+                                            <option>3:00 PM</option>
+                                            <option>4:00 PM</option>
+                                            <option>5:00 PM</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- BOTÓN ENVIAR -->
+                            <div class="d-grid gap-2">
+                                <button type="submit" class="btn btn-custom btn-lg">Agendar mi cita</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- INFORMACIÓN DE CONTACTO -->
+                <div class="col-lg-4">
+                    <div class="info-contacto">
+                        <h3 class="titulo-info">Información de contacto</h3>
+
+                        <div class="item-contacto">
+                            <div class="icono-contacto">📍</div>
+                            <div>
+                                <h4>Dirección</h4>
+                                <p>Barrio Colombia<br>Medellín, Antioquia<br>Colombia</p>
+                            </div>
+                        </div>
+
+                        <div class="item-contacto">
+                            <div class="icono-contacto">📞</div>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>+57 (4) XXX XXXX<br>+57 3XX XXX XXXX</p>
+                            </div>
+                        </div>
+
+                        <div class="item-contacto">
+                            <div class="icono-contacto">📧</div>
+                            <div>
+                                <h4>Correo</h4>
+                                <p>info@tallermecánica.com<br>citas@tallermecánica.com</p>
+                            </div>
+                        </div>
+
+                        <div class="item-contacto">
+                            <div class="icono-contacto">🕐</div>
+                            <div>
+                                <h4>Horario</h4>
+                                <p>Lunes a Viernes<br>7:00 AM - 6:00 PM<br><br>Sábado<br>8:00 AM - 2:00 PM</p>
+                            </div>
+                        </div>
+
+                        <!-- REDES SOCIALES -->
+                        <div class="redes-contacto">
+                            <h4>Síguenos en:</h4>
+                            <div class="redes-sociales">
+                                <a href="https://facebook.com" target="_blank" title="Facebook">f</a>
+                                <a href="https://instagram.com" target="_blank" title="Instagram">📷</a>
+                                <a href="https://twitter.com" target="_blank" title="Twitter">𝕏</a>
+                                <a href="https://youtube.com" target="_blank" title="YouTube">▶</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-principal">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <img src="../imagenes/logo.png" alt="Logo" style="height: 60px; margin-bottom: 15px;">
+                    <p>Estamos listos para atender tu vehículo con la mejor calidad y profesionalismo.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Enlaces rápidos</h5>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="mecanica.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+                        <li><a href="servicios.html" class="text-white-50 text-decoration-none">Servicios</a></li>
+                        <li><a href="noticias.html" class="text-white-50 text-decoration-none">Noticias</a></li>
+                        <li><a href="nosotros.html" class="text-white-50 text-decoration-none">Nosotros</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Conecta con nosotros</h5>
+                    <p class="text-white-50" style="font-size: 14px;">
+                        📞 +57 (4) XXX XXXX<br>
+                        📧 info@tallermecánica.com<br>
+                        ⏰ Lunes a Sábado
+                    </p>
+                </div>
+            </div>
+            <hr style="border-color: rgba(255,255,255,0.2);">
+            <div class="text-center">
+                <p style="font-size: 12px; color: #999;">
+                    © 2026 Taller de Mecánica. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="../JS/main.js"></script>
+
+    <!-- Script para formulario -->
+    <script>
+        document.querySelector('.formulario-contacto').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('¡Gracias por tu solicitud! Nos comunicaremos contigo en las próximas 24 horas.');
+            this.reset();
+        });
+
+        // Establecer fecha mínima
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('fecha').setAttribute('min', today);
+    </script>
+</body>
+
+</html>

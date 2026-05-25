@@ -1,0 +1,218 @@
+/* ===== SECCIÓN HERO ===== */
+.seccion-contacto-hero {
+    background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-acento) 100%);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.seccion-contacto-hero .titulo-hero {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.seccion-contacto-hero p {
+    font-size: 18px;
+    opacity: 0.95;
+}
+
+/* ===== FORMULARIO ===== */
+.formulario-container {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-top: 4px solid var(--color-acento);
+}
+
+.titulo-formulario {
+    color: var(--color-primario);
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.texto-formulario {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.seccion-form {
+    padding-bottom: 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.seccion-form:last-child {
+    border-bottom: none;
+}
+
+.titulo-seccion {
+    color: var(--color-primario);
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.form-control,
+.form-select {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--color-acento);
+    box-shadow: 0 0 0 0.2rem rgba(255, 102, 0, 0.15);
+}
+
+.form-label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-check-label {
+    font-size: 14px;
+    color: #666;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+.form-check-input {
+    border: 1px solid #ddd;
+    cursor: pointer;
+    accent-color: var(--color-acento);
+}
+
+.form-check-input:checked {
+    background-color: var(--color-acento);
+    border-color: var(--color-acento);
+}
+
+/* ===== INFORMACIÓN DE CONTACTO ===== */
+.info-contacto {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 100px;
+}
+
+.titulo-info {
+    color: var(--color-primario);
+    font-weight: 700;
+    margin-bottom: 25px;
+    font-size: 22px;
+    border-bottom: 3px solid var(--color-acento);
+    padding-bottom: 15px;
+}
+
+.item-contacto {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.item-contacto:last-child {
+    border-bottom: none;
+}
+
+.icono-contacto {
+    font-size: 32px;
+    min-width: 50px;
+    text-align: center;
+}
+
+.item-contacto h4 {
+    color: var(--color-primario);
+    font-weight: 700;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.item-contacto p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.redes-contacto {
+    margin-top: 25px;
+    padding-top: 25px;
+    border-top: 1px solid #eee;
+}
+
+.redes-contacto h4 {
+    color: var(--color-primario);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.redes-sociales {
+    display: flex;
+    gap: 12px;
+}
+
+.redes-sociales a {
+    width: 40px;
+    height: 40px;
+    background-color: var(--color-primario);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 700;
+}
+
+.redes-sociales a:hover {
+    background-color: var(--color-acento);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(255, 102, 0, 0.3);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .seccion-contacto-hero .titulo-hero {
+        font-size: 32px;
+    }
+    
+    .formulario-container {
+        padding: 25px 20px;
+    }
+    
+    .info-contacto {
+        position: static;
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .seccion-contacto-hero {
+        padding: 50px 15px;
+    }
+    
+    .seccion-contacto-hero .titulo-hero {
+        font-size: 24px;
+    }
+    
+    .formulario-container {
+        padding: 20px 15px;
+    }
+    
+    .titulo-formulario {
+        font-size: 22px;
+    }
+}

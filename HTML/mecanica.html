@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller de Mecánica - Inicio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Variables y Estilos -->
+    <link rel="stylesheet" href="../CSS/variables.css">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+    <link rel="stylesheet" href="../CSS/inicio.css">
+</head>
+
+<body>
+    <!-- HEADER/NAVEGACIÓN -->
+    <header class="header-principal">
+        <nav class="navbar navbar-expand-lg navbar-dark w-100" style="padding: 0; background: none;">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="mecanica.html">
+                    <img src="../imagenes/logo-blanco.png" alt="Logo Taller">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="mecanica.html">INICIO</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html">NOSOTROS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="servicios.html">SERVICIOS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="noticias.html">NOTICIAS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">CONTACTO</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SLIDER BANNER -->
+    <section class="slider-container">
+        <div class="slide activo">
+            <img src="../imagenes/slider01.jpg" alt="Servicio de mantenimiento" class="img-slide">
+            <div class="overlay-slider">
+                <h1 class="texto-slider">Bienvenidos a tu Mecánica de Confianza</h1>
+                <p class="subtexto-slider">Más de 14 años cuidando tu vehículo como propio</p>
+                <a href="#servicios" class="btn btn-custom">Conoce nuestros servicios</a>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="../imagenes/servicio02.jpg" alt="Diagnóstico electrónico" class="img-slide">
+            <div class="overlay-slider">
+                <h1 class="texto-slider">Tecnología de Vanguardia</h1>
+                <p class="subtexto-slider">Diagnóstico electrónico con equipos de última generación</p>
+                <a href="#servicios" class="btn btn-custom">Solicita un diagnóstico</a>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="../imagenes/servicio03.jpg" alt="Alistamiento técnico" class="img-slide">
+            <div class="overlay-slider">
+                <h1 class="texto-slider">Revísión Técnico-Mecánica</h1>
+                <p class="subtexto-slider">Garantizamos que tu auto pase en el primer intento</p>
+                <a href="#servicios" class="btn btn-custom">Agendar revisión</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS PRINCIPALES -->
+    <section class="seccion" id="servicios">
+        <div class="container">
+            <h2 class="titulo-principal">Nuestros Servicios</h2>
+
+            <div class="row g-4">
+                <!-- TARJETA 1: MANTENIMIENTO -->
+                <div class="col-lg-4 col-md-6 animar-entrada">
+                    <div class="card-custom">
+                        <img src="../imagenes/servicio01.jpg" class="card-img-top" alt="Mantenimiento">
+                        <div class="card-body">
+                            <h5 class="card-title">Servicio de Mantenimiento</h5>
+                            <p class="card-text">
+                                Cambio de aceite, revisión de frenos, inspección de suspensión y escaneo computarizado
+                                preventivo para mantener tu vehículo en perfecto estado.
+                            </p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-custom w-100"
+                                    onclick="abrirModal('mantenimiento')">Detalles</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TARJETA 2: DIAGNÓSTICO -->
+                <div class="col-lg-4 col-md-6 animar-entrada">
+                    <div class="card-custom">
+                        <img src="../imagenes/servicio02.jpg" class="card-img-top" alt="Diagnóstico">
+                        <div class="card-body">
+                            <h5 class="card-title">Diagnóstico Electrónico</h5>
+                            <p class="card-text">
+                                Equipos de última generación para leer códigos de error, diagnóstico de módulos de
+                                control y optimización de consumo de combustible.
+                            </p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-custom w-100"
+                                    onclick="abrirModal('diagnostico')">Detalles</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TARJETA 3: ALISTAMIENTO -->
+                <div class="col-lg-4 col-md-6 animar-entrada">
+                    <div class="card-custom">
+                        <img src="../imagenes/servicio03.jpg" class="card-img-top" alt="Alistamiento">
+                        <div class="card-body">
+                            <h5 class="card-title">Alistamiento Técnico-Mecánica</h5>
+                            <p class="card-text">
+                                Revisión exhaustiva de luces, llantas, emisiones y frenado. Te garantizamos pasar la
+                                revisión en el primer intento.
+                            </p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-custom w-100"
+                                    onclick="abrirModal('alistamiento')">Detalles</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE ESTADÍSTICAS -->
+    <section class="seccion seccion-gris seccion-estadisticas">
+        <div class="container">
+            <h2 class="titulo-principal">Nuestras Cifras</h2>
+
+            <div class="row text-center">
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="estadistica-box">
+                        <h3 class="contador" data-objetivo="14">0</h3>
+                        <p>Años de Experiencia</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="estadistica-box">
+                        <h3 class="contador" data-objetivo="5000">0</h3>
+                        <p>Clientes Satisfechos</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="estadistica-box">
+                        <h3 class="contador" data-objetivo="12000">0</h3>
+                        <p>Vehículos Reparados</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="estadistica-box">
+                        <h3 class="contador" data-objetivo="99">0</h3>
+                        <p>% Garantía de Servicio</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="seccion">
+        <div class="container">
+            <h2 class="titulo-principal">Lo que dicen nuestros clientes</h2>
+
+            <div class="carrusel-testimonios">
+                <div class="testimonio animar-entrada">
+                    <div class="card-custom">
+                        <div class="card-body">
+                            <div class="estrellas">★★★★★</div>
+                            <p class="texto-testimonio">
+                                "Excelente servicio. Los mecánicos son profesionales muy capacitados. Mi auto salió
+                                mejor que nunca. Altamente recomendado."
+                            </p>
+                            <p class="autor-testimonio">- Carlos García</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonio" style="display: none;">
+                    <div class="card-custom">
+                        <div class="card-body">
+                            <div class="estrellas">★★★★★</div>
+                            <p class="texto-testimonio">
+                                "Confiable, honesto y con precios justos. Llevo 5 años yendo al taller y nunca me han
+                                defraudado. Definitivamente vuelvo."
+                            </p>
+                            <p class="autor-testimonio">- María López</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonio" style="display: none;">
+                    <div class="card-custom">
+                        <div class="card-body">
+                            <div class="estrellas">★★★★★</div>
+                            <p class="texto-testimonio">
+                                "El diagnóstico fue muy detallado y exacto. Siento que realmente se preocupan por que tu
+                                vehículo esté en buenas manos."
+                            </p>
+                            <p class="autor-testimonio">- Juan Rodríguez</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controles-carrusel">
+                <button class="btn-nav-carrusel" onclick="anteriorTestimonio()">❮</button>
+                <button class="btn-nav-carrusel" onclick="siguienteTestimonio()">❯</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- LLAMADA A LA ACCIÓN -->
+    <section class="seccion seccion-gris texto-centro">
+        <div class="container">
+            <h2 class="titulo-principal">¿Necesitas ayuda con tu vehículo?</h2>
+            <p style="font-size: 18px; color: #666; margin-bottom: 30px;">
+                Contactanos hoy y agenda tu cita. Nuestro equipo está listo para ayudarte.
+            </p>
+            <a href="contacto.html" class="btn btn-custom btn-lg">Agendar cita ahora</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-principal">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="mb-3">
+                        <img src="../imagenes/logo.png" alt="Logo" style="height: 60px;">
+                    </div>
+                    <p>Somos especialistas en mantenimiento y reparación automotriz con más de 14 años en el mercado,
+                        comprometidos con la calidad y la confianza de nuestros clientes.</p>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <h5>Enlaces rápidos</h5>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="mecanica.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+                        <li><a href="nosotros.html" class="text-white-50 text-decoration-none">Nosotros</a></li>
+                        <li><a href="servicios.html" class="text-white-50 text-decoration-none">Servicios</a></li>
+                        <li><a href="noticias.html" class="text-white-50 text-decoration-none">Noticias</a></li>
+                        <li><a href="contacto.html" class="text-white-50 text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <h5>Síguenos</h5>
+                    <div class="redes-sociales">
+                        <a href="https://twitter.com" target="_blank" title="Twitter">
+                            <i class="bi bi-twitter">𝕏</i>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" title="YouTube">
+                            <i class="bi bi-youtube">▶</i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" title="Instagram">
+                            <i class="bi bi-instagram">📷</i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <hr style="border-color: rgba(255,255,255,0.2); margin: 30px 0;">
+
+            <div class="text-center">
+                <p style="font-size: 12px; color: #999;">
+                    © 2026 Taller de Mecánica. Todos los derechos reservados. | Diseñado con ❤️
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE SERVICIOS -->
+    <div id="modalServicio" class="modal-personalizado">
+        <div class="modal-content-personalizado">
+            <span class="cerrar-modal" onclick="cerrarModal()">&times;</span>
+            <h2 id="modalTitulo"></h2>
+            <div id="modalContenido"></div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="../JS/main.js"></script>
+</body>
+
+</html>

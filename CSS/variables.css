@@ -1,0 +1,57 @@
+/* ===== VARIABLES DE COLORES CORPORATIVOS ===== */
+:root {
+    --color-primario: #1a0080;
+    --color-acento: #ff6600;
+    --color-fondo: #f4f4f4;
+    --color-texto: #333;
+    --color-texto-claro: #666;
+    --color-blanco: #ffffff;
+    --color-gris-oscuro: #3a3d47;
+    --color-hover: #cc5200;
+    
+    /* Fuentes */
+    --font-principal: 'Arial', 'Segoe UI', sans-serif;
+    
+    /* Espacios */
+    --espaciado-pequeño: 10px;
+    --espaciado-medio: 20px;
+    --espaciado-grande: 40px;
+    
+    /* Sombras */
+    --sombra-suave: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --sombra-media: 0 8px 20px rgba(0, 0, 0, 0.18);
+    
+    /* Transiciones */
+    --transicion-rapida: 0.3s ease;
+}
+
+/* ===== ESTILOS BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    font-family: var(--font-principal);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+}
+
+/* ===== SCROLLBAR PERSONALIZADA ===== */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-fondo);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-primario);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-acento);
+}

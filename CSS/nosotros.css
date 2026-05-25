@@ -1,0 +1,242 @@
+/* ===== BANNER HERO ===== */
+.hero-banner {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.img-hero {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay-hero {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(26, 0, 128, 0.7) 0%, rgba(255, 102, 0, 0.4) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.titulo-hero-grande {
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.subtitulo-hero {
+    font-size: 20px;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== TIMELINE ===== */
+.timeline {
+    position: relative;
+    padding: 40px 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(to bottom, var(--color-primario), var(--color-acento));
+}
+
+.timeline-item {
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.timeline-item:nth-child(odd) {
+    flex-direction: row-reverse;
+}
+
+.timeline-content {
+    width: 45%;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-content h3 {
+    color: var(--color-primario);
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.timeline-content p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.timeline-dot {
+    width: 20px;
+    height: 20px;
+    background: var(--color-acento);
+    border: 4px solid white;
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    box-shadow: 0 0 0 4px var(--color-primario);
+}
+
+/* ===== TARJETAS MISIÓN/VISIÓN ===== */
+.tarjeta-mision {
+    text-align: center;
+    padding: 30px 25px;
+    border-top: 5px solid var(--color-acento);
+    height: 100%;
+}
+
+.icono-tarjeta {
+    font-size: 48px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.tarjeta-mision h3 {
+    color: var(--color-primario);
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.tarjeta-mision p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* ===== VENTAJAS COMPETITIVAS ===== */
+.ventaja-item {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.numero {
+    min-width: 50px;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--color-primario), var(--color-acento));
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.ventaja-item h4 {
+    color: var(--color-primario);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.ventaja-item p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ===== TESTIMONIOS ===== */
+.testimonio-card .card-body {
+    padding: 25px;
+}
+
+.estrellas-testimonio {
+    color: #ffc107;
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.texto-testimonio {
+    font-size: 14px;
+    color: #666;
+    font-style: italic;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.autor-testimonio {
+    font-size: 14px;
+    color: var(--color-acento);
+    margin: 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .hero-banner {
+        height: 350px;
+    }
+    
+    .titulo-hero-grande {
+        font-size: 36px;
+    }
+    
+    .subtitulo-hero {
+        font-size: 16px;
+    }
+    
+    .timeline::before {
+        left: 15px;
+    }
+    
+    .timeline-item {
+        flex-direction: column !important;
+    }
+    
+    .timeline-content {
+        width: 100%;
+        margin-left: 50px;
+    }
+    
+    .timeline-dot {
+        left: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-banner {
+        height: 250px;
+    }
+    
+    .titulo-hero-grande {
+        font-size: 24px;
+    }
+    
+    .ventaja-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .numero {
+        margin: 0 auto;
+    }
+}
